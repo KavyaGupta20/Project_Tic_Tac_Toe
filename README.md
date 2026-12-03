@@ -1,11 +1,11 @@
 Tic-Tac-Toe – FOCP-I Mini Project
 
 
-Project overview
+Project overview:
 Tic-Tac-Toe is a two-player, console-based game developed in C for the FOCP-I mini project. Players take turns entering positions on a 3×3 board. Player 1 uses X and Player 2 uses O. The game checks rows, columns, and diagonals for a winning line. If all nine positions are filled without a winner, the game ends in a draw.
 
 
-Team members
+Team members:
 1. Name: Kavya Gupta Roll No.: 26CSU332
 2. Name: Kashika Sharma Roll No.: 26CSU336
 
@@ -13,7 +13,7 @@ Team members
 Team name: Delulu
 
 
-Features
+Features:
 - Displays a 3×3 board with positions numbered 1–9
 - Alternates turns between Player X and Player O
 - Accepts a board position from the current player
@@ -22,12 +22,12 @@ Features
 - Displays the winner or declares a draw when the board is full
 
   
-Requirements
+Requirements:
 - A C compiler such as GCC
 - VS Code or another text editor (optional)
 
   
-Compile and run
+Compile and run:
 The source file shown in the screenshots is tictactoe.c.
 
 On Windows using GCC:
@@ -40,7 +40,7 @@ gcc tictactoe.c -o game
 ./game
 
 
-Project files
+Project files:
 - tictactoe.c – C source file shown in the screenshots
 - screenshots/ – screenshots of the game being compiled and played
 - docs/ – project documentation
